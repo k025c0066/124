@@ -1,0 +1,104 @@
+/* ページ内リンクをなめらかに */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 全体 */
+body {
+  margin: 0;
+  font-family: Meiryo, sans-serif;
+  background-color: #f7f7f7;
+}
+
+/* ===== ヘッダー ===== */
+.site-header {
+  padding: 30px 20px;
+}
+
+.school-name,
+.site-title {
+  display: inline-block;
+  border: 3px solid #000;
+  padding: 10px 20px;
+  margin-right: 20px;
+}
+
+/* ===== ナビ ===== */
+.global-nav {
+  background: #000;
+}
+
+.global-nav ul {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+}
+
+.global-nav a {
+  background: #fff;
+  padding: 10px 25px;
+  border: 2px solid #000;
+  text-decoration: none;
+  color: #000;
+}
+
+.global-nav a:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* ===== メイン ===== */
+.main-content {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* 写真一覧 横並び */
+.photo-list {
+  display: flex;                  /* 横並び */
+  justify-content: center;        /* 中央寄せ */
+  gap: 40px;                      /* 写真間隔 */
+  margin-top: 40px;
+}
+
+/* 写真リンク全体 */
+.photo-item {
+  width: 220px;                   /* 全て同じ幅 */
+  text-decoration: none;
+  color: #000;
+  background: #fff;
+  border: 2px solid #000;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+/* 画像サイズ統一 */
+.photo-item img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;              /* 縦横比維持 */
+  border: 1px solid #aaa;
+}
+
+/* テキスト */
+.photo-item p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ホバー効果 */
+.photo-item:hover {
+  transform: scale(1.05);
+  background: #eee;
+}
+
+/* ===== フッター ===== */
+.site-footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
